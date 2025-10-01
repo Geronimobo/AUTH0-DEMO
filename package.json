@@ -1,0 +1,17 @@
+{
+  "name": "auth0-express-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-openid-connect": "^2.17.1"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
